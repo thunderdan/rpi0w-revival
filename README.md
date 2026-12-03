@@ -2,7 +2,9 @@
 This might not be the best place for instructions on how to setup a raspberry pi zero W to operate as kiosk displaying a webpage in 2026 but what else am I going to do?  Start paying someone to host a webpage for me?
 
 ## Rant
-Single board computer prices are wildly increasing right now.  The former fame of the $35 raspberry pi is gone.  On august 16th 2026 it was $94 for a rpi 4b with 2GB memory, $209 for a rpi 5 with 8GB RAM and $399 for rpi 5 with 16GB RAM starter kit or $305 for the board by itself.  Rpi zero 2W is only $17... HAHA jokes on me... it's out of stock.  If I spend $89 I can get it at Canna as part of a kit with a stupid case, heat sink, and power supply.   Hmm no thanks to all of the above.<br>
+[SBC Price Tracker](price-tracker.md)
+
+Single board computer prices are wildly increasing right now.  The former fame of the $35 raspberry pi is gone.  On August 16th 2026 it was $94 for a rpi 4b with 2GB memory, $209 for a rpi 5 with 8GB RAM and $399 for rpi 5 with 16GB RAM starter kit or $305 for the board by itself.  Rpi zero 2W is only $17... HAHA jokes on me... it's out of stock.  If I spend $89 I can get it at Canna as part of a kit with a stupid case, heat sink, and power supply.   Hmm no thanks to all of the above.<br>
 
 I remember when I could spend somewhere around $20 and get a pi zero w then spend $20 more for any cables or maybe a power supply and try out a new os or new software project without taking out a loan or dipping into savings (I'm kidding).<br>
 
